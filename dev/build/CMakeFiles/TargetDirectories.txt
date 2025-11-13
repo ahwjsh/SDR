@@ -1,0 +1,3 @@
+/home/plutoSDR/sdr/dev/build/CMakeFiles/main.dir
+/home/plutoSDR/sdr/dev/build/CMakeFiles/edit_cache.dir
+/home/plutoSDR/sdr/dev/build/CMakeFiles/rebuild_cache.dir

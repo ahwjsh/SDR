@@ -1,3 +1,5 @@
-/home/plutoSDR/sdr/dev/build/CMakeFiles/main.dir
-/home/plutoSDR/sdr/dev/build/CMakeFiles/edit_cache.dir
-/home/plutoSDR/sdr/dev/build/CMakeFiles/rebuild_cache.dir
+/home/user/my/учеба/практика/SDR/dev/build/CMakeFiles/imgui.dir
+/home/user/my/учеба/практика/SDR/dev/build/CMakeFiles/implot.dir
+/home/user/my/учеба/практика/SDR/dev/build/CMakeFiles/main.dir
+/home/user/my/учеба/практика/SDR/dev/build/CMakeFiles/edit_cache.dir
+/home/user/my/учеба/практика/SDR/dev/build/CMakeFiles/rebuild_cache.dir

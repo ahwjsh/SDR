@@ -1,4 +1,4 @@
-# Install script for directory: /home/plutoSDR/sdr/dev
+# Install script for directory: /home/user/my/учеба/практика/SDR/dev
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/plutoSDR/sdr/dev/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/user/my/учеба/практика/SDR/dev/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
